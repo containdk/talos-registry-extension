@@ -16,7 +16,7 @@ metadata:
 EOF
 
 # Grab the official image to cherry-pick the static binary and certificates
-FROM ghcr.io/project-zot/zot:v2.1.23@sha256:9d3de83ac2099e6f4843045b4c9b65b7e8baf40f92d28f54906dee9d4d390fd7 AS dist
+FROM ghcr.io/project-zot/zot:v2.1.24@sha256:d8e106547699efc16c0267d7ff29efd7b17d93ecfc8c3b4d76437c2a690d9030 AS dist
 
 # Get static busybox, which supervises zot and runs the health check
 FROM busybox:stable-musl@sha256:3c6ae8008e2c2eedd141725c30b20d9c36b026eb796688f88205845ef17aa213 AS busybox
